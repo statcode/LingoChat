@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LingoChat Translation Chatbot</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+	<main>
+    <div class="chat-container">
+
+        <div class="chat-messages" id="chatMessages">
+            <div class="message bot-message">
+                Select a language you want me to translate into and then type your text (max 100 characters). <br>
+				Then hit send!
+            </div>
+        </div>
+        
+        <div class="input-container">
+            <div class="input-wrapper">
+                <input type="text" class="message-input" placeholder="Type your message..." id="messageInput">
+                <button id="send-button">
+                    <svg class="send-icon" viewBox="0 0 24 24">
+                        <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/>
+                    </svg>
+                </button>
+            </div>
+            
+            <div class="language-options">
+                <label class="language-option">
+                    <input type="radio" name="language" value="french" checked> French
+                    <span class="flag french"></span>
+                </label>
+                <label class="language-option">
+                    <input type="radio" name="language" value="spanish"> Spanish
+                    <span class="flag spanish"></span>
+                </label>
+                <label class="language-option">
+                    <input type="radio" name="language" value="lao"> Lao
+						<span class="flag laos"></span>
+                </label>
+            </div>
+        </div>
+			<footer>This is a test app for my personal project!</footer>
+
+    </div>
+	</main>
+	
+	<script src="index.js" type="module"></script>
+</body>
+</html>
