@@ -1,5 +1,3 @@
-import OpenAI from 'openai'
-
 // Send message with button click
 document.getElementById('send-button').addEventListener('click', (e) => {
     e.preventDefault();
